@@ -7,11 +7,11 @@ This is a simplified educational simulation, not a validated flight model or saf
 ## Phase 1 — Project setup
 
 - [x] Create a GitHub repository and `.gitignore`.
-- [ ] Install a C++ compiler (GCC, Clang, or MSVC).
-- [ ] Configure C++17 or C++20 and CMake.
-- [ ] Create `src/`, `include/`, `tests/`, and `docs/` directories.
-- [ ] Compile and run a Hello World application.
-- [ ] Enable compiler warnings and practice feature branches and pull requests.
+- [x] Install a C++ compiler (GCC, Clang, or MSVC).
+- [x] Configure C++17 or C++20 and CMake.
+- [x] Create `src/`, `include/`, `tests/`, and `docs/` directories.
+- [x] Compile and run a Hello World application.
+- [x ] Enable compiler warnings and practice feature branches and pull requests.
 
 ## Phase 2 — C++ fundamentals and CLI
 
