@@ -11,7 +11,7 @@ This is a simplified educational simulation, not a validated flight model or saf
 - [x] Configure C++17 or C++20 and CMake.
 - [x] Create `src/`, `include/`, `tests/`, and `docs/` directories.
 - [x] Compile and run a Hello World application.
-- [x ] Enable compiler warnings and practice feature branches and pull requests.
+- [x] Enable compiler warnings and practice feature branches and pull requests.
 
 ## Phase 2 — C++ fundamentals and CLI
 
